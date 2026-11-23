@@ -17,7 +17,6 @@
 #include "collections.h"
 #include "mtg_card_search_layout.h"
 #include "mtg_cards.h"
-#include "mtg_imgs.h"
 
 #define CLAY_IMPLEMENTATION
 #include "clay.h"

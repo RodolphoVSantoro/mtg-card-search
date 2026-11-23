@@ -359,7 +359,6 @@ card_filter_group_add(CardFilter *group, CardFilter newChild) {
 
 void
 card_filter_group_remove_at(CardFilter *group, int removeIdx) {
-	printf("removing %d from %lx\n", removeIdx, (long int)group);
 	CardFilter *arr = NULL;
 	int *size = NULL;
 
@@ -377,12 +376,9 @@ card_filter_group_remove_at(CardFilter *group, int removeIdx) {
 		return;
 	}
 
-	printf("removeIdx: %d from %d with size %d\n", removeIdx, group->type,
-		   *size);
 	card_filter_free_contents(&arr[removeIdx]);
 	// Shift remaining elements left
 	for (int i = removeIdx; i < *size - 1; i++) {
-		printf("shifting %d to %d\n", i, i + 1);
 		arr[i] = arr[i + 1];
 	}
 	(*size)--;

@@ -2,7 +2,9 @@ clay
 resources
 scryfall
 mtg-card-search
-mtg-card-search-dev
-mtg-card-search-debug
+mtg-card-search-*
 src/dependencies/*
 !src/dependencies/.gitkeep
+gprof2dot.py
+gmon.out
+callgraph.svg
